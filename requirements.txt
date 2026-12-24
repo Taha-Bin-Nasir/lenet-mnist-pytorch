@@ -1,0 +1,11 @@
+# Dependencies for the LeNet-5 / MNIST notebook
+# For GPU training, install the CUDA build of PyTorch first, using the
+# command from https://pytorch.org/get-started/locally/
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24
+matplotlib>=3.7
+jupyter
+tqdm
+torchmetrics
+mlxtend

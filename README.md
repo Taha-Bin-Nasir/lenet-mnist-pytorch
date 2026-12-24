@@ -46,7 +46,7 @@ Differences from the original 1998 paper (common in modern implementations):
 
 ```
 .
-├── lenet_mnist.ipynb    # main notebook
+├── Retrain_LeNet_on_MNIST_Dataset    # main notebook
 ├── lenet_best.pth       # trained weights (PyTorch state_dict)
 ├── requirements.txt     # Python dependencies
 └── README.md
@@ -72,7 +72,7 @@ Differences from the original 1998 paper (common in modern implementations):
 3. Start Jupyter and open the notebook:
 
    ```bash
-   jupyter notebook lenet_mnist.ipynb
+   jupyter notebook Retrain_LeNet_on_MNIST_Dataset
    ```
 
 4. Run all cells. MNIST is downloaded automatically into a local `data/` folder, which is not tracked by Git.
